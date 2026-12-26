@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>联系我们 - 明远职业技术学院校园风采</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-fade">
+  <div class="glow glow-a"></div>
+  <div class="glow glow-b"></div>
+
+  <!-- 顶部导航 -->
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a href="index.html" class="brand">
+        <img src="images/logo.png" alt="学校校徽标志">
+        <span class="brand-name">明远职业技术学院</span>
+      </a>
+      <nav class="nav-menu">
+        <a href="index.html">首页</a>
+        <a href="about.html">学校概况</a>
+        <a href="activity.html">校园活动</a>
+        <a href="contact.html" class="active">联系我们</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 页头横幅 -->
+  <section class="page-banner">
+    <h1>联系我们</h1>
+    <p>欢迎报考咨询，期待与你在校园相遇</p>
+  </section>
+
+  <!-- 联系信息与留言表单 -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-wrap">
+        <div class="contact-info">
+          <div class="info-card reveal">
+            <div class="info-icon">📍</div>
+            <div>
+              <h3>学校地址</h3>
+              <p>明远职业技术学院 科教园区博雅路 88 号</p>
+            </div>
+          </div>
+          <div class="info-card reveal">
+            <div class="info-icon">📞</div>
+            <div>
+              <h3>联系电话</h3>
+              <p>400-800-1234（招生咨询）</p>
+            </div>
+          </div>
+          <div class="info-card reveal">
+            <div class="info-icon">✉️</div>
+            <div>
+              <h3>电子邮箱</h3>
+              <p>info@mingyuan.edu.cn</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="messageForm" novalidate>
+          <div class="form-group">
+            <label for="visitorName">姓名</label>
+            <input type="text" id="visitorName" name="visitorName" placeholder="请输入你的姓名" required>
+          </div>
+          <div class="form-group">
+            <label for="visitorMessage">留言</label>
+            <textarea id="visitorMessage" name="visitorMessage" placeholder="请写下你想咨询或留言的内容" required></textarea>
+          </div>
+          <button type="submit" class="btn">提交留言</button>
+          <p class="form-tip" id="formTip"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <img src="images/logo.png" alt="学校校徽标志">
+        <span class="brand-name">明远职业技术学院</span>
+      </div>
+      <nav class="footer-nav">
+        <a href="index.html">首页</a>
+        <a href="about.html">学校概况</a>
+        <a href="activity.html">校园活动</a>
+        <a href="contact.html">联系我们</a>
+      </nav>
+    </div>
+    <div class="footer-copy">
+      <p>Copyright © <span id="year">2026</span> 明远职业技术学院 校园风采展示网站 版权所有</p>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="返回顶部">&#8679;</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
